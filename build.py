@@ -126,7 +126,7 @@ html = f"""<!doctype html>
 <header class="top">
   <div class="wrap top__in">
     <a class="logo" href="#top" aria-label="MoodSwaps home"><img src="img/brand/logo.png" alt="MoodSwaps" width="800" height="185"></a>
-    <nav class="nav" aria-label="Main">{nav_links}<a href="#beanies">Beanies</a><a href="#story">Story</a></nav>
+    <nav class="nav" aria-label="Main">{nav_links}<a href="#beanies">Beanies</a><a href="#gifts">Gifts</a><a href="#story">Story</a></nav>
     <a class="btn btn--ink btn--sm" href="{INSTAGRAM_DM}" target="_blank" rel="noopener">{IG_ICON}<span>Order</span></a>
   </div>
 </header>
@@ -279,6 +279,49 @@ html = f"""<!doctype html>
       <ol class="steps">{steps}
       </ol>
       <p class="closing">{e(story['process']['closing'])}</p>
+    </div>
+  </section>
+
+  <section class="workshop" id="gifts" aria-labelledby="gifts-h">
+    <div class="wrap">
+      <header class="workshop__head">
+        <p class="kicker">Custom gifts · the workshop</p>
+        <h2 id="gifts-h">Got an idea? I've got a whole workshop.</h2>
+        <p class="lede">Here's a little secret: behind MoodSwaps there's a studio full of toys for grown-ups. So if you're hunting for a gift nobody else on the planet will have — for your friends, your family, your favourite people — I'm in.</p>
+      </header>
+
+      <ul class="tools" aria-label="What's in the workshop">
+        <li class="tool" style="--t:-2deg;--c:var(--red)"><b>Laser engraver &amp; cutter</b><span>Wood, leather, acrylic — zap, and it's yours.</span></li>
+        <li class="tool" style="--t:1.5deg;--c:var(--blue)"><b>Embroidery machine</b><span>Stitch-by-stitch magic that survives a hundred washes.</span></li>
+        <li class="tool" style="--t:-1deg;--c:var(--green)"><b>Cricut</b><span>Vinyl cut to the millimetre, layered like a cake.</span></li>
+        <li class="tool" style="--t:2deg;--c:var(--orange)"><b>Heat press</b><span>Press it, set it, wear it forever.</span></li>
+        <li class="tool" style="--t:-1.5deg;--c:var(--purple)"><b>Screenprinting kit</b><span>Ink, frames and just the right amount of mess.</span></li>
+        <li class="tool" style="--t:1deg;--c:#E9A100"><b>Knitting machine</b><span>Cranks out cosy beanies and miles of i-cord.</span></li>
+        <li class="tool tool--big" style="--t:-.8deg"><b>+ a wild imagination &amp; a huge urge to create</b><span>The most important tool in the studio. Never switched off.</span></li>
+      </ul>
+
+      <div class="ways">
+        <article class="way">
+          <p class="way__n">You dream it</p>
+          <h3>I make it real.</h3>
+          <p>Already picturing the perfect gift? Tell me about it — I'll figure out how to bring it to life.</p>
+        </article>
+        <article class="way">
+          <p class="way__n">No idea yet?</p>
+          <h3>I'll dream something up.</h3>
+          <p>Tell me who it's for and what makes them smile. I'll come up with something they'll never forget.</p>
+        </article>
+        <article class="way way--star">
+          <p class="way__n">Or even better…</p>
+          <h3>Let's make it together!</h3>
+          <p>Come over to my studio and we'll create your gift side by side. You bring the idea, I bring the machines — and you leave with something you made with your own hands.</p>
+        </article>
+      </div>
+
+      <div class="workshop__cta">
+        <a class="btn btn--accent btn--xl" href="{INSTAGRAM_DM}" target="_blank" rel="noopener">{IG_ICON}<span>Tell me your idea on Instagram</span></a>
+        <p class="hand">psst… the weirder the idea, the better!</p>
+      </div>
     </div>
   </section>
 
