@@ -15,12 +15,18 @@ story = json.loads((ROOT / "data/story.json").read_text())
 INSTAGRAM_HANDLE = "la.fanka"
 INSTAGRAM_URL = f"https://www.instagram.com/{INSTAGRAM_HANDLE}/"
 INSTAGRAM_DM = f"https://ig.me/m/{INSTAGRAM_HANDLE}"
+EMAIL = "hello@moodswaps.com"
 SITE_URL = "https://moodswaps.com"
 
 IG_ICON = (
     '<svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" '
     'fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" '
     'stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>'
+)
+MAIL_ICON = (
+    '<svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" '
+    'fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" '
+    'stroke-width="2" stroke-linejoin="round"/></svg>'
 )
 
 
@@ -106,7 +112,7 @@ html = f"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MoodSwaps — Clothing made to be played with</title>
-<meta name="description" content="Interactive wearables for curious little hands and bold self-expression. Handmade by Kate, tested by Anna. Order on Instagram @{INSTAGRAM_HANDLE}.">
+<meta name="description" content="Interactive wearables for curious little hands and bold self-expression. Handmade by Kate, tested by Anna. Order on Instagram @{INSTAGRAM_HANDLE} or at {EMAIL}.">
 <link rel="canonical" href="{SITE_URL}/">
 <meta property="og:title" content="MoodSwaps — Clothing made to be played with">
 <meta property="og:description" content="Interactive wearables for curious little hands and bold self-expression.">
@@ -250,7 +256,10 @@ html = f"""<!doctype html>
           <label class="field">Anything else? <small>(other characters, colours, ideas…)</small>
             <textarea name="bnotes" rows="2" maxlength="400" placeholder="e.g. a tiny orange monster with one eye"></textarea>
           </label>
-          <button type="button" class="btn btn--ink btn--block js-beanie-order">{IG_ICON}<span>Order this dream beanie</span></button>
+          <div class="pair">
+            <button type="button" class="btn btn--ink js-beanie-order" data-via="instagram">{IG_ICON}<span>Order on Instagram</span></button>
+            <button type="button" class="btn btn--ghost js-beanie-order" data-via="email">{MAIL_ICON}<span>Order by email</span></button>
+          </div>
         </div>
       </div>
     </div>
@@ -319,7 +328,8 @@ html = f"""<!doctype html>
       </div>
 
       <div class="workshop__cta">
-        <a class="btn btn--accent btn--xl" href="{INSTAGRAM_DM}" target="_blank" rel="noopener">{IG_ICON}<span>Tell me your idea on Instagram</span></a>
+        <a class="btn btn--accent btn--xl" href="{INSTAGRAM_DM}" target="_blank" rel="noopener">{IG_ICON}<span>Tell me on Instagram</span></a>
+        <a class="btn btn--ghost btn--xl" href="mailto:{EMAIL}?subject=Custom%20gift%20idea">{MAIL_ICON}<span>{EMAIL}</span></a>
         <p class="hand">psst… the weirder the idea, the better!</p>
       </div>
     </div>
@@ -331,10 +341,13 @@ html = f"""<!doctype html>
       <h2 id="order-h">Everything is made to order — just message me.</h2>
       <ol class="howto">
         <li>{sewing_button(1)}<h3>Pick your piece</h3><p>Tap any product, choose the options and add your wishes.</p></li>
-        <li>{sewing_button(2)}<h3>Send it on Instagram</h3><p>Your order message is copied for you — paste it into a DM to <b>@{INSTAGRAM_HANDLE}</b>.</p></li>
+        <li>{sewing_button(2)}<h3>Send it your way</h3><p>Email it to <b>{EMAIL}</b> in one tap, or paste it into a DM to <b>@{INSTAGRAM_HANDLE}</b> on Instagram.</p></li>
         <li>{sewing_button(3)}<h3>Made by hand</h3><p>I'll confirm the details and the price, then make it just for you.</p></li>
       </ol>
-      <a class="btn btn--accent btn--xl" href="{INSTAGRAM_DM}" target="_blank" rel="noopener">{IG_ICON}<span>Message @{INSTAGRAM_HANDLE}</span></a>
+      <div class="order__cta">
+        <a class="btn btn--accent btn--xl" href="{INSTAGRAM_DM}" target="_blank" rel="noopener">{IG_ICON}<span>Message @{INSTAGRAM_HANDLE}</span></a>
+        <a class="btn btn--ghost btn--xl" href="mailto:{EMAIL}?subject=MoodSwaps%20order">{MAIL_ICON}<span>{EMAIL}</span></a>
+      </div>
     </div>
   </section>
 </main>
@@ -343,7 +356,10 @@ html = f"""<!doctype html>
   <div class="wrap foot__in">
     <img src="img/brand/logo.png" alt="MoodSwaps" width="200" height="46" loading="lazy">
     <p>Clothing made to be played with.<br>Imagined by human. Designed with AI. Made by hand.</p>
-    <a class="foot__ig" href="{INSTAGRAM_URL}" target="_blank" rel="noopener">{IG_ICON}<span>@{INSTAGRAM_HANDLE}</span></a>
+    <div class="foot__links">
+      <a class="foot__ig" href="{INSTAGRAM_URL}" target="_blank" rel="noopener">{IG_ICON}<span>@{INSTAGRAM_HANDLE}</span></a>
+      <a class="foot__ig" href="mailto:{EMAIL}">{MAIL_ICON}<span>{EMAIL}</span></a>
+    </div>
     <p class="foot__small">© 2026 MoodSwaps</p>
   </div>
 </footer>
@@ -365,17 +381,20 @@ html = f"""<!doctype html>
       <textarea class="sheet__notes" rows="2" maxlength="400" placeholder="e.g. size 98/104, blue laces"></textarea>
     </label>
     <div class="msg">
-      <p class="msg__label">Your message to @{INSTAGRAM_HANDLE}</p>
+      <p class="msg__label">Your order message</p>
       <pre class="msg__text"></pre>
     </div>
-    <button type="button" class="btn btn--ink btn--block js-send">{IG_ICON}<span>Copy message &amp; open Instagram</span></button>
-    <p class="sheet__hint">Instagram doesn't let websites pre-fill messages, so we copy it for you — just paste and send.</p>
+    <div class="pair">
+      <button type="button" class="btn btn--ink js-send" data-via="instagram">{IG_ICON}<span>Instagram</span></button>
+      <button type="button" class="btn btn--ghost js-send" data-via="email">{MAIL_ICON}<span>Email</span></button>
+    </div>
+    <p class="sheet__hint">Email opens with your order already written. For Instagram we copy the message for you — just paste and send.</p>
   </div>
 </dialog>
 
 <div class="toast" role="status" aria-live="polite"></div>
 
-<script>window.MOODSWAPS = {{ dm: {json.dumps(INSTAGRAM_DM)}, handle: {json.dumps(INSTAGRAM_HANDLE)}, beaniePrice: {beanie['price']}, extraPrice: {beanie['extra']} }};</script>
+<script>window.MOODSWAPS = {{ dm: {json.dumps(INSTAGRAM_DM)}, email: {json.dumps(EMAIL)}, handle: {json.dumps(INSTAGRAM_HANDLE)}, beaniePrice: {beanie['price']}, extraPrice: {beanie['extra']} }};</script>
 <script src="app.js" defer></script>
 </body>
 </html>

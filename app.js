@@ -56,6 +56,12 @@
     toast(ok ? 'Message copied — paste it in the Instagram chat 💌' : 'Opening Instagram… please type your order there');
     window.open(cfg.dm, '_blank', 'noopener');
   }
+  function sendByEmail(text, subject) {
+    const body = text.replace(/^Hi Kate!/, 'Hi Kate,');
+    location.href = `mailto:${cfg.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    toast(`Opening your email app — or write to ${cfg.email}`);
+  }
+  const send = (via, text, subject) => (via === 'email' ? sendByEmail(text, subject) : sendToInstagram(text));
 
   /* ---------- order sheet ---------- */
   const dlg = $('#order-dialog');
@@ -120,7 +126,8 @@
 
   $$('[data-product]').forEach((el) => el.addEventListener('click', () => openSheet(JSON.parse(el.dataset.product))));
   $('.sheet__notes', dlg).addEventListener('input', refreshMsg);
-  $('.js-send', dlg).addEventListener('click', () => sendToInstagram(buildMessage()));
+  $$('.js-send', dlg).forEach((b) => b.addEventListener('click', () =>
+    send(b.dataset.via, buildMessage(), `MoodSwaps order: ${current.title}`)));
   dlg.addEventListener('click', (ev) => { if (ev.target === dlg) dlg.close(); }); // click on backdrop
 
   /* ---------- beanie builder ---------- */
@@ -147,7 +154,7 @@
     $$('.builder input').forEach((i) => i.addEventListener('change', update));
     update();
 
-    $('.js-beanie-order').addEventListener('click', () => {
+    $$('.js-beanie-order').forEach((btn) => btn.addEventListener('click', () => {
       const on = decos();
       const extra = Math.max(0, on.length - 2);
       const total = cfg.beaniePrice + extra * cfg.extraPrice;
@@ -157,7 +164,7 @@
         + `\n• Decorations: ${on.length ? on.join(', ') : 'not sure yet — help me choose!'}`;
       if (notes) msg += `\n• Ideas: ${notes}`;
       msg += `\n• Estimated price: €${total}${extra ? ` (incl. ${extra} extra decoration${extra > 1 ? 's' : ''})` : ''}`;
-      sendToInstagram(msg + '\n\nFound you on moodswaps.com ✨');
-    });
+      send(btn.dataset.via, msg + '\n\nFound you on moodswaps.com ✨', 'MoodSwaps order: Dream Beanie');
+    }));
   }
 })();

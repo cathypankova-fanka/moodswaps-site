@@ -1,7 +1,7 @@
 # MoodSwaps — сайт
 
 Статический сайт moodswaps.com: «Clothing made to be played with».
-Заказы принимаются в Instagram [@la.fanka](https://www.instagram.com/la.fanka/).
+Заказы принимаются в Instagram [@la.fanka](https://www.instagram.com/la.fanka/) и по почте hello@moodswaps.com.
 
 ## Как устроено
 

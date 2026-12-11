@@ -297,6 +297,12 @@ select { font: inherit; padding: 10px 12px; border-radius: 12px; border: 2px sol
   transform: rotate(-1deg); transition: background-color .4s;
 }
 
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.pair .btn { padding-inline: .8em; }
+.order__cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
+.order .btn--ghost { --fg: var(--paper); }
+.foot__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+
 /* ---------- workshop / custom gifts ---------- */
 .workshop { padding: clamp(64px, 9vw, 120px) 0; background: var(--paper-2); position: relative; overflow: hidden; }
 .workshop__head { max-width: 820px; margin-bottom: clamp(36px, 5vw, 56px); }
