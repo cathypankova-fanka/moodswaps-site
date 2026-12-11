@@ -351,7 +351,7 @@ html = f"""<!doctype html>
 <dialog class="sheet" id="order-dialog" aria-labelledby="sheet-title">
   <form method="dialog" class="sheet__close"><button aria-label="Close">×</button></form>
   <div class="sheet__media">
-    <img class="sheet__img" src="" alt="">
+    <img class="sheet__img" alt="">
     <div class="sheet__thumbs"></div>
   </div>
   <div class="sheet__body">
