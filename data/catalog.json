@@ -101,7 +101,7 @@
      "id": "flower-t-shirt",
      "title": "Flower T-shirt",
      "sub": "DTF print + laces",
-     "price": 40,
+     "price": 30,
      "desc": "Lace a new flower every day — same tee, brand-new bloom.",
      "images": [
       "img/products/flower-t-shirt-1.jpg"
@@ -112,7 +112,7 @@
      "id": "cats-in-threads-t-shirt-dtf-print",
      "title": "Cats in Threads T-shirt",
      "sub": "DTF print + laces",
-     "price": 40,
+     "price": 30,
      "desc": "Cats tangled in real threads you can lace, pull and restyle.",
      "images": [
       "img/products/cats-in-threads-t-shirt-dtf-print-1.jpg",
@@ -142,7 +142,7 @@
      "id": "moms-memory-t-shirt",
      "title": "Mom's Memory T-shirt",
      "sub": "Swappable mini tees",
-     "price": 40,
+     "price": 30,
      "desc": "They used to be babies, now they're toddlers... So many baby clothes left that don't fit anymore. Why not use them to keep the memory? Let's make interchangeable little T-shirts from your baby's old clothes and you can wear them on this memory T-shirt!",
      "images": [
       "img/products/moms-memory-t-shirt-1.jpg",
@@ -156,7 +156,7 @@
      "id": "daddys-memory-t-shirt",
      "title": "Daddy's Memory T-shirt",
      "sub": "Swappable mini tees",
-     "price": 40,
+     "price": 30,
      "desc": "They used to be babies, now they're toddlers... So many baby clothes left that don't fit anymore. Why not use them to keep the memory? Let's make interchangeable little T-shirts from your baby's old clothes and you can wear them on this memory T-shirt!",
      "images": [
       "img/products/daddys-memory-t-shirt-1.jpg",
@@ -170,7 +170,7 @@
      "id": "baby-sock-wanted",
      "title": "Baby Sock — Wanted",
      "sub": "Lost-sock memory piece",
-     "price": 50,
+     "price": 30,
      "desc": "Oh, we have so many baby socks where the matching pair is lost and will never be found! Why not use them as decoration and memory then?",
      "images": [
       "img/products/baby-sock-wanted-1.jpg"
