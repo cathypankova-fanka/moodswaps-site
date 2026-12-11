@@ -1,0 +1,48 @@
+{
+ "story": {
+  "heading": "Hi, I'm Kate — and this started with my daughter Anna.",
+  "body": "<p>I’ve always loved finding fun, unusual clothing for both of us —<br/>but I kept running into the same problem:<br/>I’d get tired of a design long before the garment wore out.<br/><br/>So I started wondering:<br/>What if clothing could change with you?<br/><br/>That idea became swappable designs…<br/>then evolved into lace-based wearable art when Anna became obsessed<br/>with playing with the cords on my clothes.<br/><br/>And then came another thought:<br/>What if I brought the idea of a busy board into kidswear —<br/>adding playful interactive elements children could wear and play with?<br/><br/>That’s how the MoodSwaps Monsters were born:<br/>Click, Zippy, Lacey and Buttons. They all have special characters and \"life\" in cartoons and books I made for Anna (e.g. <a href=\"https://youtube.com/watch?v=ByCGMzhy_Xw&feature=youtu.be\" target=\"_blank\" title=\"the story of Click on youtube\">this one is the story of Click</a>)<br/><br/>Anna fell completely in love with them —<br/>and now refuses to wear almost anything else.<br/><br/>So I decided to share these ideas with the world.<br/></p>",
+  "ending": "Because maybe someone else wants to play with their clothes too.",
+  "main": "img/story/img-3993.jpg",
+  "carousel": [
+   "img/story/img-1346.jpg",
+   "img/story/img-4123.jpg",
+   "img/story/img-4041.jpg",
+   "img/story/img-3988.jpg",
+   "img/story/img-4009.jpg",
+   "img/story/img-4115.jpg"
+  ]
+ },
+ "process": {
+  "headline": "Imagined by human. Designed with AI. Made by hand.",
+  "sub": "Every MoodSwaps piece starts with my ideas, evolves through AI-assisted design, and is handcrafted and tested in real life before it reaches you.",
+  "closing": "Only after surviving real life does it become part of MoodSwaps.",
+  "steps": [
+   {
+    "title": "Idea & Concept",
+    "text": "Every design begins with a spark of inspiration and a clear vision of what I want to create.",
+    "img": "img/story/img-3947.jpg"
+   },
+   {
+    "title": "AI-Assisted Design Exploration",
+    "text": "I collaborate with AI tools to explore design possibilities, refine patterns, and bring my vision to life digitally.",
+    "img": "img/story/2d-202603271640.jpg"
+   },
+   {
+    "title": "DTF / Embroidery / Vinyl cut / Screenprinting File Preparation",
+    "text": "The digital design is carefully converted into DTF print, screenprinting stencil, multi-layered iron-on vinyl transfer or embroidery files, ready for production with precision and care.",
+    "img": "img/story/photo-2026-04-20-16-00-51.jpg"
+   },
+   {
+    "title": "Handmade Interactive Element Production",
+    "text": "Each interactive element is handcrafted with attention to detail, ensuring quality and uniqueness in every piece.",
+    "img": "img/story/img-3774.jpg"
+   },
+   {
+    "title": "Real-Life Testing with Kate & Anna",
+    "text": "Before reaching you, every product is tested in real-life situations to ensure it meets our high standards. For example initially I started with DTF transfers, but found that they come in totally different quality. One Click has already survived 6 washes and still alive and the other one was all damaged after the first wash... Then I found that embroidery survives frequent washing essential for kids clothes way better. And played around with embroidery and applique embroidery. Then I also experimented with using iron-on vinyl (omg, surprisingly it's one of the best surviving methods so far!) and screenprinting (painting on the T-shirt with special ink and a frame set). So now I use all of those methods depending on what design I want to make.",
+    "img": "img/story/img-3889.jpg"
+   }
+  ]
+ }
+}

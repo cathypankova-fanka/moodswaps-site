@@ -1,0 +1,869 @@
+{
+ "shop": {
+  "name": "Moodswaps",
+  "description": "Clothing made to be played with.\n\nInteractive wearables for curious little hands\nand bold self-expression.",
+  "primaryDomain": {
+   "url": "https://moodswaps.com"
+  }
+ },
+ "products": {
+  "nodes": [
+   {
+    "id": "gid://shopify/Product/15458772975993",
+    "handle": "hairstyles-hoody",
+    "title": "Hairstyles Hoody (DTF print and laces)",
+    "status": "ACTIVE",
+    "tags": [
+     "adults",
+     "laces"
+    ],
+    "descriptionHtml": "<p>Experiment with different hairstyles made with laces. Also use different laces and get different feel each time you add a different color. Endless creativity on your hoody!</p>",
+    "options": [
+     {
+      "name": "Color",
+      "values": [
+       "Pink",
+       "Beige",
+       "Black",
+       "Blue",
+       "Orange",
+       "Purple",
+       "White",
+       "Red"
+      ]
+     },
+     {
+      "name": "Size",
+      "values": [
+       "XS",
+       "S",
+       "M",
+       "L",
+       "XL"
+      ]
+     }
+    ],
+    "priceRangeV2": {
+     "minVariantPrice": {
+      "amount": "50.0",
+      "currencyCode": "EUR"
+     },
+     "maxVariantPrice": {
+      "amount": "50.0"
+     }
+    },
+    "media": {
+     "nodes": [
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageApr15_2026_12_09_14PM_1600x.png.jpg?v=1776251842",
+        "width": 1536,
+        "height": 1024
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Product/15458858041721",
+    "handle": "little-busy-monster-buttons",
+    "title": "Little busy monster Buttons (DTF print and buttons)",
+    "status": "ACTIVE",
+    "tags": [
+     "buttons",
+     "kids"
+    ],
+    "descriptionHtml": "<p>The kid can practice on using the buttons while playing with Buttons </p>",
+    "options": [
+     {
+      "name": "Title",
+      "values": [
+       "Default Title"
+      ]
+     }
+    ],
+    "priceRangeV2": {
+     "minVariantPrice": {
+      "amount": "30.0",
+      "currencyCode": "EUR"
+     },
+     "maxVariantPrice": {
+      "amount": "30.0"
+     }
+    },
+    "media": {
+     "nodes": [
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageApr15_2026_02_12_13PM_1600x.png.jpg?v=1776255295",
+        "width": 1024,
+        "height": 1536
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Product/15458859057529",
+    "handle": "little-busy-monster-zippy",
+    "title": "Little busy monster Click (DTF print and buckles)",
+    "status": "ACTIVE",
+    "tags": [
+     "kids"
+    ],
+    "descriptionHtml": "<p>The kid can learn using buckles</p>",
+    "options": [
+     {
+      "name": "Title",
+      "values": [
+       "Default Title"
+      ]
+     }
+    ],
+    "priceRangeV2": {
+     "minVariantPrice": {
+      "amount": "30.0",
+      "currencyCode": "EUR"
+     },
+     "maxVariantPrice": {
+      "amount": "30.0"
+     }
+    },
+    "media": {
+     "nodes": [
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/b6858036-b534-47df-b28f-502f72707a68_1600x.png.jpg?v=1776679521",
+        "width": 1024,
+        "height": 1536
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Product/15465808527737",
+    "handle": "little-busy-monster-zippy-1",
+    "title": "Little Busy Monster Zippy (DTF print + zipper)",
+    "status": "ACTIVE",
+    "tags": [
+     "kids"
+    ],
+    "descriptionHtml": "<p><br></p>",
+    "options": [
+     {
+      "name": "Title",
+      "values": [
+       "Default Title"
+      ]
+     }
+    ],
+    "priceRangeV2": {
+     "minVariantPrice": {
+      "amount": "30.0",
+      "currencyCode": "EUR"
+     },
+     "maxVariantPrice": {
+      "amount": "30.0"
+     }
+    },
+    "media": {
+     "nodes": [
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageApr20_2026_11_52_50AM_1600x.png.jpg?v=1776678816",
+        "width": 1024,
+        "height": 1536
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Product/15465811935609",
+    "handle": "little-busy-monster-lacey",
+    "title": "Little Busy Monster Lacey (DTF print + laces)",
+    "status": "ACTIVE",
+    "tags": [
+     "kids"
+    ],
+    "descriptionHtml": "",
+    "options": [
+     {
+      "name": "Title",
+      "values": [
+       "Default Title"
+      ]
+     }
+    ],
+    "priceRangeV2": {
+     "minVariantPrice": {
+      "amount": "30.0",
+      "currencyCode": "EUR"
+     },
+     "maxVariantPrice": {
+      "amount": "30.0"
+     }
+    },
+    "media": {
+     "nodes": [
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/63c0560a-8719-4b35-9909-12044ae92d2d_1600x.png.jpg?v=1776678895",
+        "width": 1024,
+        "height": 1536
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Product/15465820324217",
+    "handle": "flower-t-shirt",
+    "title": "Flower T-shirt (DTF print + laces)",
+    "status": "ACTIVE",
+    "tags": [
+     "adults",
+     "laces"
+    ],
+    "descriptionHtml": "",
+    "options": [
+     {
+      "name": "Title",
+      "values": [
+       "Default Title"
+      ]
+     }
+    ],
+    "priceRangeV2": {
+     "minVariantPrice": {
+      "amount": "40.0",
+      "currencyCode": "EUR"
+     },
+     "maxVariantPrice": {
+      "amount": "40.0"
+     }
+    },
+    "media": {
+     "nodes": [
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageApr20_2026_11_56_07AM_1600x.png.jpg?v=1776678991",
+        "width": 1024,
+        "height": 1536
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Product/15465831530873",
+    "handle": "cats-in-threads-t-shirt-dtf-print",
+    "title": "Cats in threads T-shirt (DTF print + laces)",
+    "status": "ACTIVE",
+    "tags": [
+     "adults",
+     "laces"
+    ],
+    "descriptionHtml": "",
+    "options": [
+     {
+      "name": "Title",
+      "values": [
+       "Default Title"
+      ]
+     }
+    ],
+    "priceRangeV2": {
+     "minVariantPrice": {
+      "amount": "40.0",
+      "currencyCode": "EUR"
+     },
+     "maxVariantPrice": {
+      "amount": "40.0"
+     }
+    },
+    "media": {
+     "nodes": [
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageApr20_2026_11_57_30AM_1600x.png.jpg?v=1776679150",
+        "width": 1024,
+        "height": 1536
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Product/15465832513913",
+    "handle": "cats-in-threads-t-shirt-dtf-print-copy",
+    "title": "Cats in threads T-shirt (DTF print + laces)",
+    "status": "ACTIVE",
+    "tags": [
+     "adults",
+     "laces"
+    ],
+    "descriptionHtml": "",
+    "options": [
+     {
+      "name": "Title",
+      "values": [
+       "Default Title"
+      ]
+     }
+    ],
+    "priceRangeV2": {
+     "minVariantPrice": {
+      "amount": "40.0",
+      "currencyCode": "EUR"
+     },
+     "maxVariantPrice": {
+      "amount": "40.0"
+     }
+    },
+    "media": {
+     "nodes": [
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/53369f04-573c-41c8-836a-c48befb977bb_1600x.png.jpg?v=1776679223",
+        "width": 1024,
+        "height": 1536
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Product/15469118980473",
+    "handle": "kings-day-t-shirt-dtf",
+    "title": "King's Day T-shirt",
+    "status": "ARCHIVED",
+    "tags": [
+     "king"
+    ],
+    "descriptionHtml": "",
+    "options": [
+     {
+      "name": "Title",
+      "values": [
+       "Default Title"
+      ]
+     }
+    ],
+    "priceRangeV2": {
+     "minVariantPrice": {
+      "amount": "30.0",
+      "currencyCode": "EUR"
+     },
+     "maxVariantPrice": {
+      "amount": "30.0"
+     }
+    },
+    "media": {
+     "nodes": [
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageApr21_2026_03_02_00PM_1600x.png.jpg?v=1776776590",
+        "width": 1536,
+        "height": 1024
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Product/15469119340921",
+    "handle": "black-is-the-new-orange",
+    "title": "Black is the new orange",
+    "status": "ARCHIVED",
+    "tags": [
+     "king"
+    ],
+    "descriptionHtml": "",
+    "options": [
+     {
+      "name": "Title",
+      "values": [
+       "Default Title"
+      ]
+     }
+    ],
+    "priceRangeV2": {
+     "minVariantPrice": {
+      "amount": "30.0",
+      "currencyCode": "EUR"
+     },
+     "maxVariantPrice": {
+      "amount": "30.0"
+     }
+    },
+    "media": {
+     "nodes": [
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageApr21_2026_02_57_00PM_1600x.png.jpg?v=1776776643",
+        "width": 1536,
+        "height": 1024
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Product/15469120258425",
+    "handle": "404-orange-not-found",
+    "title": "404: Orange not found",
+    "status": "ARCHIVED",
+    "tags": [
+     "king"
+    ],
+    "descriptionHtml": "",
+    "options": [
+     {
+      "name": "Title",
+      "values": [
+       "Default Title"
+      ]
+     }
+    ],
+    "priceRangeV2": {
+     "minVariantPrice": {
+      "amount": "30.0",
+      "currencyCode": "EUR"
+     },
+     "maxVariantPrice": {
+      "amount": "30.0"
+     }
+    },
+    "media": {
+     "nodes": [
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageApr21_2026_02_55_54PM_1600x.png.jpg?v=1776776684",
+        "width": 1536,
+        "height": 1024
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Product/15469121110393",
+    "handle": "orange-t-shirt-for-imaginative-minds",
+    "title": "Orange T-shirt for imaginative minds",
+    "status": "ARCHIVED",
+    "tags": [
+     "king"
+    ],
+    "descriptionHtml": "",
+    "options": [
+     {
+      "name": "Title",
+      "values": [
+       "Default Title"
+      ]
+     }
+    ],
+    "priceRangeV2": {
+     "minVariantPrice": {
+      "amount": "30.0",
+      "currencyCode": "EUR"
+     },
+     "maxVariantPrice": {
+      "amount": "30.0"
+     }
+    },
+    "media": {
+     "nodes": [
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageApr21_2026_03_05_05PM_1600x.png.jpg?v=1776776720",
+        "width": 1536,
+        "height": 1024
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Product/15469121995129",
+    "handle": "i-identify-as-orange-today",
+    "title": "I identify as orange today",
+    "status": "ARCHIVED",
+    "tags": [
+     "king"
+    ],
+    "descriptionHtml": "",
+    "options": [
+     {
+      "name": "Title",
+      "values": [
+       "Default Title"
+      ]
+     }
+    ],
+    "priceRangeV2": {
+     "minVariantPrice": {
+      "amount": "30.0",
+      "currencyCode": "EUR"
+     },
+     "maxVariantPrice": {
+      "amount": "30.0"
+     }
+    },
+    "media": {
+     "nodes": [
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageApr21_2026_02_55_49PM_1600x.png.jpg?v=1776776745",
+        "width": 1536,
+        "height": 1024
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Product/15694177927545",
+    "handle": "daddys-memory-t-shirt",
+    "title": "Daddy's memory T-shirt",
+    "status": "ACTIVE",
+    "tags": [
+     "adults"
+    ],
+    "descriptionHtml": "<p>They used to be babies, now they're toddlers... So many baby clothes left that don't fit anymore. Why not use them to keep the memory? Let's make interchangeable little T-shirts from your baby's old clothes and you can wear them on this memory T-shirt!</p>",
+    "options": [
+     {
+      "name": "Title",
+      "values": [
+       "Default Title"
+      ]
+     }
+    ],
+    "priceRangeV2": {
+     "minVariantPrice": {
+      "amount": "40.0",
+      "currencyCode": "EUR"
+     },
+     "maxVariantPrice": {
+      "amount": "40.0"
+     }
+    },
+    "media": {
+     "nodes": [
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageAug11_2026_03_41_02PM_1_1600x.png.jpg?v=1786455914",
+        "width": 1254,
+        "height": 1254
+       }
+      },
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageAug11_2026_03_41_02PM_2_1600x.png.jpg?v=1786455914",
+        "width": 1254,
+        "height": 1254
+       }
+      },
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageAug11_2026_03_41_03PM_3_1600x.png.jpg?v=1786455914",
+        "width": 1254,
+        "height": 1254
+       }
+      },
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageAug11_2026_03_41_03PM_4_1600x.png.jpg?v=1786455914",
+        "width": 1254,
+        "height": 1254
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Product/15694215414137",
+    "handle": "moms-memory-t-shirt",
+    "title": "Mom's memory T-shirt",
+    "status": "ACTIVE",
+    "tags": [
+     "adults",
+     "parents"
+    ],
+    "descriptionHtml": "<p><meta charset=\"utf-8\">They used to be babies, now they're toddlers... So many baby clothes left that don't fit anymore. Why not use them to keep the memory? Let's make interchangeable little T-shirts from your baby's old clothes and you can wear them on this memory T-shirt!</p>",
+    "options": [
+     {
+      "name": "Title",
+      "values": [
+       "Default Title"
+      ]
+     }
+    ],
+    "priceRangeV2": {
+     "minVariantPrice": {
+      "amount": "40.0",
+      "currencyCode": "EUR"
+     },
+     "maxVariantPrice": {
+      "amount": "40.0"
+     }
+    },
+    "media": {
+     "nodes": [
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageAug11_2026_04_07_16PM_2_1600x.png.jpg?v=1786457340",
+        "width": 1254,
+        "height": 1254
+       }
+      },
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageAug11_2026_04_07_16PM_3_1600x.png.jpg?v=1786457340",
+        "width": 1254,
+        "height": 1254
+       }
+      },
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageAug11_2026_04_07_16PM_4_1600x.png.jpg?v=1786457340",
+        "width": 1254,
+        "height": 1254
+       }
+      },
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageAug11_2026_04_07_16PM_1_1600x.png.jpg?v=1786457340",
+        "width": 1254,
+        "height": 1254
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Product/15694217511289",
+    "handle": "baby-sock-wanted",
+    "title": "Baby sock - Wanted",
+    "status": "ACTIVE",
+    "tags": [
+     "adults",
+     "parents"
+    ],
+    "descriptionHtml": "<p>Oh, we have so many baby socks where the matching pair is lost and will never be found! Why not use them as decoration and memory then?</p>",
+    "options": [
+     {
+      "name": "Title",
+      "values": [
+       "Default Title"
+      ]
+     }
+    ],
+    "priceRangeV2": {
+     "minVariantPrice": {
+      "amount": "50.0",
+      "currencyCode": "EUR"
+     },
+     "maxVariantPrice": {
+      "amount": "50.0"
+     }
+    },
+    "media": {
+     "nodes": [
+      {
+       "alt": "",
+       "image": {
+        "url": "https://cdn.shopify.com/s/files/1/0994/9646/0665/files/ChatGPTImageAug11_2026_04_09_21PM_1600x.png.jpg?v=1786457426",
+        "width": 1254,
+        "height": 1254
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/Product/15961659048313",
+    "handle": "dream-beanie",
+    "title": "Dream Beanie",
+    "status": "DRAFT",
+    "tags": [
+     "beanies",
+     "made-to-order"
+    ],
+    "descriptionHtml": "<p><strong>Your dream beanie, made just for you.</strong></p><p>Pick a size, tell us your colour and which swappable decorations you'd like — characters, bows, pom-poms, or anything else your mood is asking for — and we'll make it by hand.</p><p><strong>The base set includes the knitted beanie + 2 swappable decorations.</strong> Want more? Extra decorations are €5 each — just add them to your cart.</p><p><em>Every beanie is made to order.</em></p>",
+    "options": [
+     {
+      "name": "Size",
+      "values": [
+       "Adult",
+       "Kids"
+      ]
+     }
+    ],
+    "priceRangeV2": {
+     "minVariantPrice": {
+      "amount": "30.0",
+      "currencyCode": "EUR"
+     },
+     "maxVariantPrice": {
+      "amount": "30.0"
+     }
+    },
+    "media": {
+     "nodes": []
+    }
+   },
+   {
+    "id": "gid://shopify/Product/15961659146617",
+    "handle": "extra-decoration-for-beanie",
+    "title": "Extra Decoration for Beanie",
+    "status": "DRAFT",
+    "tags": [
+     "add-on",
+     "beanies",
+     "made-to-order"
+    ],
+    "descriptionHtml": "<p>One more swappable decoration for your MoodSwaps beanie — a character, a bow, a pom-pom or whatever you dream up. Add as many as you like; the base Dream Beanie already includes 2.</p><p><em>Made to order.</em></p>",
+    "options": [
+     {
+      "name": "Title",
+      "values": [
+       "Default Title"
+      ]
+     }
+    ],
+    "priceRangeV2": {
+     "minVariantPrice": {
+      "amount": "5.0",
+      "currencyCode": "EUR"
+     },
+     "maxVariantPrice": {
+      "amount": "5.0"
+     }
+    },
+    "media": {
+     "nodes": []
+    }
+   }
+  ]
+ },
+ "collections": {
+  "nodes": [
+   {
+    "handle": "frontpage",
+    "title": "Home page",
+    "descriptionHtml": "",
+    "image": null,
+    "products": {
+     "nodes": [
+      {
+       "handle": "hairstyles-hoody"
+      }
+     ]
+    }
+   },
+   {
+    "handle": "moodswaps-adults",
+    "title": "Moodswaps Laces",
+    "descriptionHtml": "<p><meta charset=\"utf-8\">Express your style, mood and ideas without changing your whole outfit.</p>",
+    "image": null,
+    "products": {
+     "nodes": [
+      {
+       "handle": "cats-in-threads-t-shirt-dtf-print-copy"
+      },
+      {
+       "handle": "cats-in-threads-t-shirt-dtf-print"
+      },
+      {
+       "handle": "flower-t-shirt"
+      },
+      {
+       "handle": "hairstyles-hoody"
+      }
+     ]
+    }
+   },
+   {
+    "handle": "moodswaps-kids",
+    "title": "Moodswaps Kids",
+    "descriptionHtml": "<p><meta charset=\"utf-8\">Interactive clothing that keeps little hands busy wherever they go.</p>",
+    "image": null,
+    "products": {
+     "nodes": [
+      {
+       "handle": "little-busy-monster-lacey"
+      },
+      {
+       "handle": "little-busy-monster-zippy-1"
+      },
+      {
+       "handle": "little-busy-monster-zippy"
+      },
+      {
+       "handle": "little-busy-monster-buttons"
+      }
+     ]
+    }
+   },
+   {
+    "handle": "moodswaps-parents-memories",
+    "title": "Moodswaps Parents memories",
+    "descriptionHtml": "",
+    "image": null,
+    "products": {
+     "nodes": [
+      {
+       "handle": "baby-sock-wanted"
+      },
+      {
+       "handle": "moms-memory-t-shirt"
+      },
+      {
+       "handle": "daddys-memory-t-shirt"
+      }
+     ]
+    }
+   },
+   {
+    "handle": "moodswaps-knitted-beanies",
+    "title": "Moodswaps Knitted Beanies",
+    "descriptionHtml": "<p><strong>One beanie is cozy. A beanie you can restyle is a whole personality.</strong></p><p>Let's be honest: a single beanie with nothing to swap, snap or stick on is just… a bit boring. So we gave knitted beanies a playful twist. Every MoodSwaps beanie is made to be dressed up with swappable decorations — little characters, bows, pom-poms, and whatever else your mood is asking for today.</p><p>Feeling silly? Pop on a monster. Feeling sweet? Go for a bow. Feeling fluffy? Pom-pom, obviously. Change it in the morning, change it after lunch, change it just because — same warm beanie, brand-new mood.</p><p><em>Your beanie. Your vibe. Swap it whenever you like.</em></p>",
+    "image": null,
+    "products": {
+     "nodes": [
+      {
+       "handle": "extra-decoration-for-beanie"
+      },
+      {
+       "handle": "dream-beanie"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

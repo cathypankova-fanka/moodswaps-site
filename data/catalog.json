@@ -1,0 +1,196 @@
+{
+ "collections": [
+  {
+   "id": "kids",
+   "title": "Moodswaps Kids",
+   "kicker": "Little Busy Monsters",
+   "color": "yellow",
+   "headline": "A busy board they can wear.",
+   "intro": "Interactive clothing that keeps little hands busy wherever they go.",
+   "items": [
+    {
+     "id": "little-busy-monster-zippy",
+     "title": "Click",
+     "sub": "DTF print + buckles",
+     "price": 30,
+     "desc": "The kid can learn using buckles",
+     "images": [
+      "img/products/little-busy-monster-zippy-1.jpg"
+     ],
+     "options": []
+    },
+    {
+     "id": "little-busy-monster-zippy-1",
+     "title": "Zippy",
+     "sub": "DTF print + zipper",
+     "price": 30,
+     "desc": "Zip it up, zip it down — Zippy loves a good zipper workout.",
+     "images": [
+      "img/products/little-busy-monster-zippy-1-1.jpg"
+     ],
+     "options": []
+    },
+    {
+     "id": "little-busy-monster-lacey",
+     "title": "Lacey",
+     "sub": "DTF print + laces",
+     "price": 30,
+     "desc": "Lacey is all about threading, pulling and tying her laces.",
+     "images": [
+      "img/products/little-busy-monster-lacey-1.jpg"
+     ],
+     "options": []
+    },
+    {
+     "id": "little-busy-monster-buttons",
+     "title": "Buttons",
+     "sub": "DTF print + buttons",
+     "price": 30,
+     "desc": "The kid can practice on using the buttons while playing with Buttons",
+     "images": [
+      "img/products/little-busy-monster-buttons-1.jpg"
+     ],
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "laces",
+   "title": "Moodswaps Laces",
+   "kicker": "Unlace your mood",
+   "color": "purple",
+   "headline": "Change the look, not the outfit.",
+   "intro": "Express your style, mood and ideas without changing your whole outfit.",
+   "items": [
+    {
+     "id": "hairstyles-hoody",
+     "title": "Hairstyles Hoody",
+     "sub": "DTF print + laces",
+     "price": 50,
+     "desc": "Experiment with different hairstyles made with laces. Also use different laces and get different feel each time you add a different color. Endless creativity on your hoody!",
+     "images": [
+      "img/products/hairstyles-hoody-1.jpg"
+     ],
+     "options": [
+      {
+       "name": "Color",
+       "values": [
+        "Pink",
+        "Beige",
+        "Black",
+        "Blue",
+        "Orange",
+        "Purple",
+        "White",
+        "Red"
+       ]
+      },
+      {
+       "name": "Size",
+       "values": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "flower-t-shirt",
+     "title": "Flower T-shirt",
+     "sub": "DTF print + laces",
+     "price": 40,
+     "desc": "Lace a new flower every day — same tee, brand-new bloom.",
+     "images": [
+      "img/products/flower-t-shirt-1.jpg"
+     ],
+     "options": []
+    },
+    {
+     "id": "cats-in-threads-t-shirt-dtf-print",
+     "title": "Cats in Threads T-shirt",
+     "sub": "DTF print + laces",
+     "price": 40,
+     "desc": "Cats tangled in real threads you can lace, pull and restyle.",
+     "images": [
+      "img/products/cats-in-threads-t-shirt-dtf-print-1.jpg",
+      "img/products/cats-in-threads-t-shirt-dtf-print-copy-1.jpg"
+     ],
+     "options": [
+      {
+       "name": "Design",
+       "values": [
+        "Design 1",
+        "Design 2"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "memories",
+   "title": "Moodswaps Parents Memories",
+   "kicker": "For grown-ups",
+   "color": "blue",
+   "headline": "Keep memories close to you.",
+   "intro": "Fun and memorable way to use the old baby clothes that don't fit them anymore.",
+   "items": [
+    {
+     "id": "moms-memory-t-shirt",
+     "title": "Mom's Memory T-shirt",
+     "sub": "Swappable mini tees",
+     "price": 40,
+     "desc": "They used to be babies, now they're toddlers... So many baby clothes left that don't fit anymore. Why not use them to keep the memory? Let's make interchangeable little T-shirts from your baby's old clothes and you can wear them on this memory T-shirt!",
+     "images": [
+      "img/products/moms-memory-t-shirt-1.jpg",
+      "img/products/moms-memory-t-shirt-2.jpg",
+      "img/products/moms-memory-t-shirt-3.jpg",
+      "img/products/moms-memory-t-shirt-4.jpg"
+     ],
+     "options": []
+    },
+    {
+     "id": "daddys-memory-t-shirt",
+     "title": "Daddy's Memory T-shirt",
+     "sub": "Swappable mini tees",
+     "price": 40,
+     "desc": "They used to be babies, now they're toddlers... So many baby clothes left that don't fit anymore. Why not use them to keep the memory? Let's make interchangeable little T-shirts from your baby's old clothes and you can wear them on this memory T-shirt!",
+     "images": [
+      "img/products/daddys-memory-t-shirt-1.jpg",
+      "img/products/daddys-memory-t-shirt-2.jpg",
+      "img/products/daddys-memory-t-shirt-3.jpg",
+      "img/products/daddys-memory-t-shirt-4.jpg"
+     ],
+     "options": []
+    },
+    {
+     "id": "baby-sock-wanted",
+     "title": "Baby Sock — Wanted",
+     "sub": "Lost-sock memory piece",
+     "price": 50,
+     "desc": "Oh, we have so many baby socks where the matching pair is lost and will never be found! Why not use them as decoration and memory then?",
+     "images": [
+      "img/products/baby-sock-wanted-1.jpg"
+     ],
+     "options": []
+    }
+   ]
+  }
+ ],
+ "beanie": {
+  "id": "beanies",
+  "title": "Moodswaps Knitted Beanies",
+  "color": "red",
+  "intro": "Your dream beanie, made just for you. Pick a size, tell us your colour and which swappable decorations you'd like — characters, bows, pom-poms, or anything else your mood is asking for — and we'll make it by hand. The base set includes the knitted beanie + 2 swappable decorations. Want more? Extra decorations are €5 each — just add them to your cart. Every beanie is made to order.",
+  "coll": "One beanie is cozy. A beanie you can restyle is a whole personality. Let's be honest: a single beanie with nothing to swap, snap or stick on is just… a bit boring. So we gave knitted beanies a playful twist. Every MoodSwaps beanie is made to be dressed up with swappable decorations — little characters, bows, pom-poms, and whatever else your mood is asking for today. Feeling silly? Pop on a monster. Feeling sweet? Go for a bow. Feeling fluffy? Pom-pom, obviously. Change it in the morning, change it after lunch, change it just because — same warm beanie, brand-new mood. Your beanie. Your vibe. Swap it whenever you like.",
+  "price": 30,
+  "extra": 5,
+  "sizes": [
+   "Adult",
+   "Kids"
+  ]
+ }
+}
